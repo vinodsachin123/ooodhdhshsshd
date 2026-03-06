@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>College Name</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #3498db;
+      color: #fff;
+      padding: 1em;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 1em;
+      text-decoration: none;
+    }
+    nav a:hover {
+      color: #f1c40f;
+    }
+    .option {
+      padding: 2em;
+      border-bottom: 1px solid #ddd;
+    }
+    .option img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .option h2 {
+      color: #3498db;
+    }
+    .btn {
+      background-color: #3498db;
+      color: #fff;
+      padding: 0.5em 1em;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background-color: #2980b9;
+    }
+    @media (max-width: 768px) {
+      .option {
+        padding: 1em;
+      }
+    }
+    @media (max-width: 480px) {
+      header {
+        padding: 0.5em;
+      }
+      nav a {
+        margin: 0 0.5em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>College Name</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section id="about" class="option">
+      <h2>About Us</h2>
+      <img src="college-image1.jpg" alt="College Image">
+      <p>College info...</p>
+      <button class="btn">Learn More</button>
+    </section>
+    <section id="courses" class="option">
+      <h2>Courses</h2>
+      <img src="courses-image.jpg" alt="Courses Image">
+      <ul>
+        <li>B.Sc</li>
+        <li>B.A</li>
+      </ul>
+      <button class="btn">View Courses</button>
+    </section>
+    <section id="contact" class="option">
+      <h2>Contact</h2>
+      <img src="contact-image.jpg" alt="Contact Image">
+      <p>Email: info@colgename.edu</p>
+      <button class="btn">Get in Touch</button>
+    </section>
+  </main>
+</body>
+</html>
